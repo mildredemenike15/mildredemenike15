@@ -15,8 +15,9 @@ I enjoy building practical cybersecurity projects that demonstrate real world sk
 - ## Project
   | Project | Description | Respository |
   |---------|-------------|-------------|
-  | OSINT Investigation | Conductied an OSINT Investigation on a target organiztaion | Coming soon |
-  | Log Analysis | Analyze IIS windows Events Log to indentify attackers | Coming soon
+  | OSINT Investigation | Conductied an OSINT Investigation on a target organiztaion | https://github.com/mildredemenike15/osint-project |
+  | Log Analysis | Analyze IIS windows Events Log to indentify attackers | Coming soon |
+  | Malware Analysis | Analysis of malware | Coming soon |
   
   ## skills
   ### Operating system
